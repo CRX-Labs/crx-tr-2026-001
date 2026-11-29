@@ -1,0 +1,1201 @@
+seed,pattern,model,target,predicted,correct
+42,000,Dummy,0,0,1
+42,000,GaussianNB,0,0,1
+42,000,BernoulliNB,0,0,1
+42,000,Logistic,0,0,1
+42,000,Decision tree,0,0,1
+42,001,Dummy,2,0,0
+42,001,GaussianNB,2,0,0
+42,001,BernoulliNB,2,0,0
+42,001,Logistic,2,0,0
+42,001,Decision tree,2,0,0
+42,010,Dummy,0,0,1
+42,010,GaussianNB,0,2,0
+42,010,BernoulliNB,0,1,0
+42,010,Logistic,0,1,0
+42,010,Decision tree,0,1,0
+42,011,Dummy,2,0,0
+42,011,GaussianNB,2,0,0
+42,011,BernoulliNB,2,0,0
+42,011,Logistic,2,2,1
+42,011,Decision tree,2,2,1
+42,100,Dummy,0,0,1
+42,100,GaussianNB,0,0,1
+42,100,BernoulliNB,0,0,1
+42,100,Logistic,0,0,1
+42,100,Decision tree,0,1,0
+42,101,Dummy,0,0,1
+42,101,GaussianNB,0,2,0
+42,101,BernoulliNB,0,2,0
+42,101,Logistic,0,2,0
+42,101,Decision tree,0,1,0
+42,110,Dummy,1,0,0
+42,110,GaussianNB,1,0,0
+42,110,BernoulliNB,1,0,0
+42,110,Logistic,1,0,0
+42,110,Decision tree,1,0,0
+42,111,Dummy,1,0,0
+42,111,GaussianNB,1,0,0
+42,111,BernoulliNB,1,0,0
+42,111,Logistic,1,1,1
+42,111,Decision tree,1,0,0
+43,000,Dummy,0,0,1
+43,000,GaussianNB,0,0,1
+43,000,BernoulliNB,0,0,1
+43,000,Logistic,0,0,1
+43,000,Decision tree,0,0,1
+43,001,Dummy,2,0,0
+43,001,GaussianNB,2,0,0
+43,001,BernoulliNB,2,0,0
+43,001,Logistic,2,0,0
+43,001,Decision tree,2,0,0
+43,010,Dummy,0,0,1
+43,010,GaussianNB,0,2,0
+43,010,BernoulliNB,0,1,0
+43,010,Logistic,0,1,0
+43,010,Decision tree,0,1,0
+43,011,Dummy,2,0,0
+43,011,GaussianNB,2,0,0
+43,011,BernoulliNB,2,0,0
+43,011,Logistic,2,2,1
+43,011,Decision tree,2,2,1
+43,100,Dummy,0,0,1
+43,100,GaussianNB,0,0,1
+43,100,BernoulliNB,0,0,1
+43,100,Logistic,0,0,1
+43,100,Decision tree,0,1,0
+43,101,Dummy,0,0,1
+43,101,GaussianNB,0,2,0
+43,101,BernoulliNB,0,2,0
+43,101,Logistic,0,2,0
+43,101,Decision tree,0,1,0
+43,110,Dummy,1,0,0
+43,110,GaussianNB,1,0,0
+43,110,BernoulliNB,1,0,0
+43,110,Logistic,1,0,0
+43,110,Decision tree,1,0,0
+43,111,Dummy,1,0,0
+43,111,GaussianNB,1,0,0
+43,111,BernoulliNB,1,0,0
+43,111,Logistic,1,1,1
+43,111,Decision tree,1,0,0
+44,000,Dummy,0,2,0
+44,000,GaussianNB,0,0,1
+44,000,BernoulliNB,0,0,1
+44,000,Logistic,0,0,1
+44,000,Decision tree,0,0,1
+44,001,Dummy,2,0,0
+44,001,GaussianNB,2,0,0
+44,001,BernoulliNB,2,0,0
+44,001,Logistic,2,0,0
+44,001,Decision tree,2,0,0
+44,010,Dummy,0,0,1
+44,010,GaussianNB,0,2,0
+44,010,BernoulliNB,0,1,0
+44,010,Logistic,0,1,0
+44,010,Decision tree,0,1,0
+44,011,Dummy,2,0,0
+44,011,GaussianNB,2,0,0
+44,011,BernoulliNB,2,0,0
+44,011,Logistic,2,2,1
+44,011,Decision tree,2,2,1
+44,100,Dummy,0,0,1
+44,100,GaussianNB,0,0,1
+44,100,BernoulliNB,0,0,1
+44,100,Logistic,0,0,1
+44,100,Decision tree,0,1,0
+44,101,Dummy,0,0,1
+44,101,GaussianNB,0,2,0
+44,101,BernoulliNB,0,2,0
+44,101,Logistic,0,2,0
+44,101,Decision tree,0,1,0
+44,110,Dummy,1,0,0
+44,110,GaussianNB,1,0,0
+44,110,BernoulliNB,1,0,0
+44,110,Logistic,1,0,0
+44,110,Decision tree,1,0,0
+44,111,Dummy,1,0,0
+44,111,GaussianNB,1,0,0
+44,111,BernoulliNB,1,0,0
+44,111,Logistic,1,1,1
+44,111,Decision tree,1,0,0
+45,000,Dummy,0,0,1
+45,000,GaussianNB,0,0,1
+45,000,BernoulliNB,0,0,1
+45,000,Logistic,0,0,1
+45,000,Decision tree,0,0,1
+45,001,Dummy,2,0,0
+45,001,GaussianNB,2,0,0
+45,001,BernoulliNB,2,0,0
+45,001,Logistic,2,0,0
+45,001,Decision tree,2,0,0
+45,010,Dummy,0,0,1
+45,010,GaussianNB,0,2,0
+45,010,BernoulliNB,0,1,0
+45,010,Logistic,0,1,0
+45,010,Decision tree,0,1,0
+45,011,Dummy,2,0,0
+45,011,GaussianNB,2,0,0
+45,011,BernoulliNB,2,0,0
+45,011,Logistic,2,2,1
+45,011,Decision tree,2,2,1
+45,100,Dummy,0,0,1
+45,100,GaussianNB,0,0,1
+45,100,BernoulliNB,0,0,1
+45,100,Logistic,0,0,1
+45,100,Decision tree,0,1,0
+45,101,Dummy,0,0,1
+45,101,GaussianNB,0,2,0
+45,101,BernoulliNB,0,2,0
+45,101,Logistic,0,2,0
+45,101,Decision tree,0,1,0
+45,110,Dummy,1,0,0
+45,110,GaussianNB,1,0,0
+45,110,BernoulliNB,1,0,0
+45,110,Logistic,1,0,0
+45,110,Decision tree,1,0,0
+45,111,Dummy,1,0,0
+45,111,GaussianNB,1,0,0
+45,111,BernoulliNB,1,0,0
+45,111,Logistic,1,1,1
+45,111,Decision tree,1,0,0
+46,000,Dummy,0,0,1
+46,000,GaussianNB,0,0,1
+46,000,BernoulliNB,0,0,1
+46,000,Logistic,0,0,1
+46,000,Decision tree,0,0,1
+46,001,Dummy,2,0,0
+46,001,GaussianNB,2,0,0
+46,001,BernoulliNB,2,0,0
+46,001,Logistic,2,0,0
+46,001,Decision tree,2,0,0
+46,010,Dummy,0,0,1
+46,010,GaussianNB,0,2,0
+46,010,BernoulliNB,0,1,0
+46,010,Logistic,0,1,0
+46,010,Decision tree,0,1,0
+46,011,Dummy,2,0,0
+46,011,GaussianNB,2,0,0
+46,011,BernoulliNB,2,0,0
+46,011,Logistic,2,2,1
+46,011,Decision tree,2,2,1
+46,100,Dummy,0,0,1
+46,100,GaussianNB,0,0,1
+46,100,BernoulliNB,0,0,1
+46,100,Logistic,0,0,1
+46,100,Decision tree,0,1,0
+46,101,Dummy,0,0,1
+46,101,GaussianNB,0,2,0
+46,101,BernoulliNB,0,2,0
+46,101,Logistic,0,2,0
+46,101,Decision tree,0,1,0
+46,110,Dummy,1,0,0
+46,110,GaussianNB,1,0,0
+46,110,BernoulliNB,1,0,0
+46,110,Logistic,1,0,0
+46,110,Decision tree,1,0,0
+46,111,Dummy,1,0,0
+46,111,GaussianNB,1,0,0
+46,111,BernoulliNB,1,0,0
+46,111,Logistic,1,1,1
+46,111,Decision tree,1,0,0
+47,000,Dummy,0,0,1
+47,000,GaussianNB,0,0,1
+47,000,BernoulliNB,0,0,1
+47,000,Logistic,0,0,1
+47,000,Decision tree,0,0,1
+47,001,Dummy,2,0,0
+47,001,GaussianNB,2,0,0
+47,001,BernoulliNB,2,0,0
+47,001,Logistic,2,0,0
+47,001,Decision tree,2,0,0
+47,010,Dummy,0,0,1
+47,010,GaussianNB,0,2,0
+47,010,BernoulliNB,0,1,0
+47,010,Logistic,0,1,0
+47,010,Decision tree,0,2,0
+47,011,Dummy,2,0,0
+47,011,GaussianNB,2,0,0
+47,011,BernoulliNB,2,0,0
+47,011,Logistic,2,2,1
+47,011,Decision tree,2,2,1
+47,100,Dummy,0,0,1
+47,100,GaussianNB,0,0,1
+47,100,BernoulliNB,0,0,1
+47,100,Logistic,0,0,1
+47,100,Decision tree,0,1,0
+47,101,Dummy,0,0,1
+47,101,GaussianNB,0,2,0
+47,101,BernoulliNB,0,2,0
+47,101,Logistic,0,2,0
+47,101,Decision tree,0,1,0
+47,110,Dummy,1,0,0
+47,110,GaussianNB,1,0,0
+47,110,BernoulliNB,1,0,0
+47,110,Logistic,1,0,0
+47,110,Decision tree,1,0,0
+47,111,Dummy,1,0,0
+47,111,GaussianNB,1,0,0
+47,111,BernoulliNB,1,0,0
+47,111,Logistic,1,1,1
+47,111,Decision tree,1,0,0
+48,000,Dummy,0,0,1
+48,000,GaussianNB,0,0,1
+48,000,BernoulliNB,0,0,1
+48,000,Logistic,0,0,1
+48,000,Decision tree,0,0,1
+48,001,Dummy,2,0,0
+48,001,GaussianNB,2,0,0
+48,001,BernoulliNB,2,0,0
+48,001,Logistic,2,0,0
+48,001,Decision tree,2,0,0
+48,010,Dummy,0,0,1
+48,010,GaussianNB,0,2,0
+48,010,BernoulliNB,0,1,0
+48,010,Logistic,0,1,0
+48,010,Decision tree,0,1,0
+48,011,Dummy,2,0,0
+48,011,GaussianNB,2,0,0
+48,011,BernoulliNB,2,0,0
+48,011,Logistic,2,2,1
+48,011,Decision tree,2,2,1
+48,100,Dummy,0,0,1
+48,100,GaussianNB,0,0,1
+48,100,BernoulliNB,0,0,1
+48,100,Logistic,0,0,1
+48,100,Decision tree,0,1,0
+48,101,Dummy,0,0,1
+48,101,GaussianNB,0,2,0
+48,101,BernoulliNB,0,2,0
+48,101,Logistic,0,2,0
+48,101,Decision tree,0,1,0
+48,110,Dummy,1,0,0
+48,110,GaussianNB,1,0,0
+48,110,BernoulliNB,1,0,0
+48,110,Logistic,1,0,0
+48,110,Decision tree,1,0,0
+48,111,Dummy,1,0,0
+48,111,GaussianNB,1,0,0
+48,111,BernoulliNB,1,0,0
+48,111,Logistic,1,1,1
+48,111,Decision tree,1,0,0
+49,000,Dummy,0,0,1
+49,000,GaussianNB,0,0,1
+49,000,BernoulliNB,0,0,1
+49,000,Logistic,0,0,1
+49,000,Decision tree,0,0,1
+49,001,Dummy,2,0,0
+49,001,GaussianNB,2,0,0
+49,001,BernoulliNB,2,0,0
+49,001,Logistic,2,0,0
+49,001,Decision tree,2,0,0
+49,010,Dummy,0,0,1
+49,010,GaussianNB,0,2,0
+49,010,BernoulliNB,0,1,0
+49,010,Logistic,0,1,0
+49,010,Decision tree,0,1,0
+49,011,Dummy,2,0,0
+49,011,GaussianNB,2,0,0
+49,011,BernoulliNB,2,0,0
+49,011,Logistic,2,2,1
+49,011,Decision tree,2,2,1
+49,100,Dummy,0,0,1
+49,100,GaussianNB,0,0,1
+49,100,BernoulliNB,0,0,1
+49,100,Logistic,0,0,1
+49,100,Decision tree,0,1,0
+49,101,Dummy,0,0,1
+49,101,GaussianNB,0,2,0
+49,101,BernoulliNB,0,2,0
+49,101,Logistic,0,2,0
+49,101,Decision tree,0,1,0
+49,110,Dummy,1,0,0
+49,110,GaussianNB,1,0,0
+49,110,BernoulliNB,1,0,0
+49,110,Logistic,1,0,0
+49,110,Decision tree,1,0,0
+49,111,Dummy,1,0,0
+49,111,GaussianNB,1,0,0
+49,111,BernoulliNB,1,0,0
+49,111,Logistic,1,1,1
+49,111,Decision tree,1,0,0
+50,000,Dummy,0,0,1
+50,000,GaussianNB,0,0,1
+50,000,BernoulliNB,0,0,1
+50,000,Logistic,0,0,1
+50,000,Decision tree,0,0,1
+50,001,Dummy,2,0,0
+50,001,GaussianNB,2,0,0
+50,001,BernoulliNB,2,0,0
+50,001,Logistic,2,0,0
+50,001,Decision tree,2,0,0
+50,010,Dummy,0,0,1
+50,010,GaussianNB,0,2,0
+50,010,BernoulliNB,0,1,0
+50,010,Logistic,0,1,0
+50,010,Decision tree,0,1,0
+50,011,Dummy,2,0,0
+50,011,GaussianNB,2,0,0
+50,011,BernoulliNB,2,0,0
+50,011,Logistic,2,2,1
+50,011,Decision tree,2,2,1
+50,100,Dummy,0,0,1
+50,100,GaussianNB,0,0,1
+50,100,BernoulliNB,0,0,1
+50,100,Logistic,0,0,1
+50,100,Decision tree,0,1,0
+50,101,Dummy,0,0,1
+50,101,GaussianNB,0,2,0
+50,101,BernoulliNB,0,2,0
+50,101,Logistic,0,2,0
+50,101,Decision tree,0,1,0
+50,110,Dummy,1,0,0
+50,110,GaussianNB,1,0,0
+50,110,BernoulliNB,1,0,0
+50,110,Logistic,1,0,0
+50,110,Decision tree,1,0,0
+50,111,Dummy,1,0,0
+50,111,GaussianNB,1,0,0
+50,111,BernoulliNB,1,0,0
+50,111,Logistic,1,1,1
+50,111,Decision tree,1,0,0
+51,000,Dummy,0,0,1
+51,000,GaussianNB,0,0,1
+51,000,BernoulliNB,0,0,1
+51,000,Logistic,0,0,1
+51,000,Decision tree,0,0,1
+51,001,Dummy,2,0,0
+51,001,GaussianNB,2,0,0
+51,001,BernoulliNB,2,0,0
+51,001,Logistic,2,0,0
+51,001,Decision tree,2,0,0
+51,010,Dummy,0,0,1
+51,010,GaussianNB,0,2,0
+51,010,BernoulliNB,0,1,0
+51,010,Logistic,0,1,0
+51,010,Decision tree,0,1,0
+51,011,Dummy,2,0,0
+51,011,GaussianNB,2,0,0
+51,011,BernoulliNB,2,0,0
+51,011,Logistic,2,2,1
+51,011,Decision tree,2,2,1
+51,100,Dummy,0,0,1
+51,100,GaussianNB,0,0,1
+51,100,BernoulliNB,0,0,1
+51,100,Logistic,0,0,1
+51,100,Decision tree,0,1,0
+51,101,Dummy,0,0,1
+51,101,GaussianNB,0,2,0
+51,101,BernoulliNB,0,2,0
+51,101,Logistic,0,2,0
+51,101,Decision tree,0,1,0
+51,110,Dummy,1,0,0
+51,110,GaussianNB,1,0,0
+51,110,BernoulliNB,1,0,0
+51,110,Logistic,1,0,0
+51,110,Decision tree,1,0,0
+51,111,Dummy,1,0,0
+51,111,GaussianNB,1,0,0
+51,111,BernoulliNB,1,0,0
+51,111,Logistic,1,1,1
+51,111,Decision tree,1,0,0
+52,000,Dummy,0,2,0
+52,000,GaussianNB,0,0,1
+52,000,BernoulliNB,0,0,1
+52,000,Logistic,0,0,1
+52,000,Decision tree,0,0,1
+52,001,Dummy,2,0,0
+52,001,GaussianNB,2,0,0
+52,001,BernoulliNB,2,0,0
+52,001,Logistic,2,0,0
+52,001,Decision tree,2,0,0
+52,010,Dummy,0,0,1
+52,010,GaussianNB,0,2,0
+52,010,BernoulliNB,0,1,0
+52,010,Logistic,0,1,0
+52,010,Decision tree,0,1,0
+52,011,Dummy,2,0,0
+52,011,GaussianNB,2,0,0
+52,011,BernoulliNB,2,0,0
+52,011,Logistic,2,2,1
+52,011,Decision tree,2,2,1
+52,100,Dummy,0,0,1
+52,100,GaussianNB,0,0,1
+52,100,BernoulliNB,0,0,1
+52,100,Logistic,0,0,1
+52,100,Decision tree,0,1,0
+52,101,Dummy,0,0,1
+52,101,GaussianNB,0,2,0
+52,101,BernoulliNB,0,2,0
+52,101,Logistic,0,2,0
+52,101,Decision tree,0,1,0
+52,110,Dummy,1,0,0
+52,110,GaussianNB,1,0,0
+52,110,BernoulliNB,1,0,0
+52,110,Logistic,1,0,0
+52,110,Decision tree,1,0,0
+52,111,Dummy,1,0,0
+52,111,GaussianNB,1,0,0
+52,111,BernoulliNB,1,0,0
+52,111,Logistic,1,1,1
+52,111,Decision tree,1,0,0
+53,000,Dummy,0,0,1
+53,000,GaussianNB,0,0,1
+53,000,BernoulliNB,0,0,1
+53,000,Logistic,0,0,1
+53,000,Decision tree,0,0,1
+53,001,Dummy,2,0,0
+53,001,GaussianNB,2,0,0
+53,001,BernoulliNB,2,0,0
+53,001,Logistic,2,0,0
+53,001,Decision tree,2,0,0
+53,010,Dummy,0,0,1
+53,010,GaussianNB,0,2,0
+53,010,BernoulliNB,0,1,0
+53,010,Logistic,0,1,0
+53,010,Decision tree,0,1,0
+53,011,Dummy,2,0,0
+53,011,GaussianNB,2,0,0
+53,011,BernoulliNB,2,0,0
+53,011,Logistic,2,2,1
+53,011,Decision tree,2,2,1
+53,100,Dummy,0,0,1
+53,100,GaussianNB,0,0,1
+53,100,BernoulliNB,0,0,1
+53,100,Logistic,0,0,1
+53,100,Decision tree,0,1,0
+53,101,Dummy,0,0,1
+53,101,GaussianNB,0,2,0
+53,101,BernoulliNB,0,2,0
+53,101,Logistic,0,2,0
+53,101,Decision tree,0,1,0
+53,110,Dummy,1,0,0
+53,110,GaussianNB,1,0,0
+53,110,BernoulliNB,1,0,0
+53,110,Logistic,1,0,0
+53,110,Decision tree,1,0,0
+53,111,Dummy,1,0,0
+53,111,GaussianNB,1,0,0
+53,111,BernoulliNB,1,0,0
+53,111,Logistic,1,1,1
+53,111,Decision tree,1,0,0
+54,000,Dummy,0,0,1
+54,000,GaussianNB,0,0,1
+54,000,BernoulliNB,0,0,1
+54,000,Logistic,0,0,1
+54,000,Decision tree,0,0,1
+54,001,Dummy,2,0,0
+54,001,GaussianNB,2,0,0
+54,001,BernoulliNB,2,0,0
+54,001,Logistic,2,0,0
+54,001,Decision tree,2,0,0
+54,010,Dummy,0,0,1
+54,010,GaussianNB,0,2,0
+54,010,BernoulliNB,0,1,0
+54,010,Logistic,0,1,0
+54,010,Decision tree,0,1,0
+54,011,Dummy,2,0,0
+54,011,GaussianNB,2,0,0
+54,011,BernoulliNB,2,0,0
+54,011,Logistic,2,2,1
+54,011,Decision tree,2,2,1
+54,100,Dummy,0,0,1
+54,100,GaussianNB,0,0,1
+54,100,BernoulliNB,0,0,1
+54,100,Logistic,0,0,1
+54,100,Decision tree,0,1,0
+54,101,Dummy,0,0,1
+54,101,GaussianNB,0,2,0
+54,101,BernoulliNB,0,2,0
+54,101,Logistic,0,2,0
+54,101,Decision tree,0,1,0
+54,110,Dummy,1,0,0
+54,110,GaussianNB,1,0,0
+54,110,BernoulliNB,1,0,0
+54,110,Logistic,1,0,0
+54,110,Decision tree,1,0,0
+54,111,Dummy,1,0,0
+54,111,GaussianNB,1,0,0
+54,111,BernoulliNB,1,0,0
+54,111,Logistic,1,1,1
+54,111,Decision tree,1,0,0
+55,000,Dummy,0,0,1
+55,000,GaussianNB,0,0,1
+55,000,BernoulliNB,0,0,1
+55,000,Logistic,0,0,1
+55,000,Decision tree,0,0,1
+55,001,Dummy,2,0,0
+55,001,GaussianNB,2,0,0
+55,001,BernoulliNB,2,0,0
+55,001,Logistic,2,0,0
+55,001,Decision tree,2,0,0
+55,010,Dummy,0,0,1
+55,010,GaussianNB,0,2,0
+55,010,BernoulliNB,0,1,0
+55,010,Logistic,0,1,0
+55,010,Decision tree,0,1,0
+55,011,Dummy,2,0,0
+55,011,GaussianNB,2,0,0
+55,011,BernoulliNB,2,0,0
+55,011,Logistic,2,2,1
+55,011,Decision tree,2,2,1
+55,100,Dummy,0,0,1
+55,100,GaussianNB,0,0,1
+55,100,BernoulliNB,0,0,1
+55,100,Logistic,0,0,1
+55,100,Decision tree,0,1,0
+55,101,Dummy,0,0,1
+55,101,GaussianNB,0,2,0
+55,101,BernoulliNB,0,2,0
+55,101,Logistic,0,2,0
+55,101,Decision tree,0,1,0
+55,110,Dummy,1,0,0
+55,110,GaussianNB,1,0,0
+55,110,BernoulliNB,1,0,0
+55,110,Logistic,1,0,0
+55,110,Decision tree,1,0,0
+55,111,Dummy,1,0,0
+55,111,GaussianNB,1,0,0
+55,111,BernoulliNB,1,0,0
+55,111,Logistic,1,1,1
+55,111,Decision tree,1,0,0
+56,000,Dummy,0,2,0
+56,000,GaussianNB,0,0,1
+56,000,BernoulliNB,0,0,1
+56,000,Logistic,0,0,1
+56,000,Decision tree,0,0,1
+56,001,Dummy,2,0,0
+56,001,GaussianNB,2,0,0
+56,001,BernoulliNB,2,0,0
+56,001,Logistic,2,0,0
+56,001,Decision tree,2,0,0
+56,010,Dummy,0,0,1
+56,010,GaussianNB,0,2,0
+56,010,BernoulliNB,0,1,0
+56,010,Logistic,0,1,0
+56,010,Decision tree,0,1,0
+56,011,Dummy,2,0,0
+56,011,GaussianNB,2,0,0
+56,011,BernoulliNB,2,0,0
+56,011,Logistic,2,2,1
+56,011,Decision tree,2,2,1
+56,100,Dummy,0,0,1
+56,100,GaussianNB,0,0,1
+56,100,BernoulliNB,0,0,1
+56,100,Logistic,0,0,1
+56,100,Decision tree,0,1,0
+56,101,Dummy,0,0,1
+56,101,GaussianNB,0,2,0
+56,101,BernoulliNB,0,2,0
+56,101,Logistic,0,2,0
+56,101,Decision tree,0,1,0
+56,110,Dummy,1,0,0
+56,110,GaussianNB,1,0,0
+56,110,BernoulliNB,1,0,0
+56,110,Logistic,1,0,0
+56,110,Decision tree,1,0,0
+56,111,Dummy,1,0,0
+56,111,GaussianNB,1,0,0
+56,111,BernoulliNB,1,0,0
+56,111,Logistic,1,1,1
+56,111,Decision tree,1,0,0
+57,000,Dummy,0,0,1
+57,000,GaussianNB,0,0,1
+57,000,BernoulliNB,0,0,1
+57,000,Logistic,0,0,1
+57,000,Decision tree,0,0,1
+57,001,Dummy,2,0,0
+57,001,GaussianNB,2,0,0
+57,001,BernoulliNB,2,0,0
+57,001,Logistic,2,0,0
+57,001,Decision tree,2,0,0
+57,010,Dummy,0,0,1
+57,010,GaussianNB,0,2,0
+57,010,BernoulliNB,0,1,0
+57,010,Logistic,0,1,0
+57,010,Decision tree,0,1,0
+57,011,Dummy,2,0,0
+57,011,GaussianNB,2,0,0
+57,011,BernoulliNB,2,0,0
+57,011,Logistic,2,2,1
+57,011,Decision tree,2,2,1
+57,100,Dummy,0,0,1
+57,100,GaussianNB,0,0,1
+57,100,BernoulliNB,0,0,1
+57,100,Logistic,0,0,1
+57,100,Decision tree,0,1,0
+57,101,Dummy,0,0,1
+57,101,GaussianNB,0,2,0
+57,101,BernoulliNB,0,2,0
+57,101,Logistic,0,2,0
+57,101,Decision tree,0,1,0
+57,110,Dummy,1,0,0
+57,110,GaussianNB,1,0,0
+57,110,BernoulliNB,1,0,0
+57,110,Logistic,1,0,0
+57,110,Decision tree,1,0,0
+57,111,Dummy,1,0,0
+57,111,GaussianNB,1,0,0
+57,111,BernoulliNB,1,0,0
+57,111,Logistic,1,1,1
+57,111,Decision tree,1,0,0
+58,000,Dummy,0,0,1
+58,000,GaussianNB,0,0,1
+58,000,BernoulliNB,0,0,1
+58,000,Logistic,0,0,1
+58,000,Decision tree,0,0,1
+58,001,Dummy,2,0,0
+58,001,GaussianNB,2,0,0
+58,001,BernoulliNB,2,0,0
+58,001,Logistic,2,0,0
+58,001,Decision tree,2,0,0
+58,010,Dummy,0,0,1
+58,010,GaussianNB,0,2,0
+58,010,BernoulliNB,0,1,0
+58,010,Logistic,0,1,0
+58,010,Decision tree,0,1,0
+58,011,Dummy,2,0,0
+58,011,GaussianNB,2,0,0
+58,011,BernoulliNB,2,0,0
+58,011,Logistic,2,2,1
+58,011,Decision tree,2,2,1
+58,100,Dummy,0,0,1
+58,100,GaussianNB,0,0,1
+58,100,BernoulliNB,0,0,1
+58,100,Logistic,0,0,1
+58,100,Decision tree,0,1,0
+58,101,Dummy,0,0,1
+58,101,GaussianNB,0,2,0
+58,101,BernoulliNB,0,2,0
+58,101,Logistic,0,2,0
+58,101,Decision tree,0,1,0
+58,110,Dummy,1,0,0
+58,110,GaussianNB,1,0,0
+58,110,BernoulliNB,1,0,0
+58,110,Logistic,1,0,0
+58,110,Decision tree,1,0,0
+58,111,Dummy,1,0,0
+58,111,GaussianNB,1,0,0
+58,111,BernoulliNB,1,0,0
+58,111,Logistic,1,1,1
+58,111,Decision tree,1,0,0
+59,000,Dummy,0,2,0
+59,000,GaussianNB,0,0,1
+59,000,BernoulliNB,0,0,1
+59,000,Logistic,0,0,1
+59,000,Decision tree,0,0,1
+59,001,Dummy,2,0,0
+59,001,GaussianNB,2,0,0
+59,001,BernoulliNB,2,0,0
+59,001,Logistic,2,0,0
+59,001,Decision tree,2,0,0
+59,010,Dummy,0,0,1
+59,010,GaussianNB,0,2,0
+59,010,BernoulliNB,0,1,0
+59,010,Logistic,0,1,0
+59,010,Decision tree,0,1,0
+59,011,Dummy,2,0,0
+59,011,GaussianNB,2,0,0
+59,011,BernoulliNB,2,0,0
+59,011,Logistic,2,2,1
+59,011,Decision tree,2,2,1
+59,100,Dummy,0,0,1
+59,100,GaussianNB,0,0,1
+59,100,BernoulliNB,0,0,1
+59,100,Logistic,0,0,1
+59,100,Decision tree,0,1,0
+59,101,Dummy,0,0,1
+59,101,GaussianNB,0,2,0
+59,101,BernoulliNB,0,2,0
+59,101,Logistic,0,2,0
+59,101,Decision tree,0,1,0
+59,110,Dummy,1,0,0
+59,110,GaussianNB,1,0,0
+59,110,BernoulliNB,1,0,0
+59,110,Logistic,1,0,0
+59,110,Decision tree,1,0,0
+59,111,Dummy,1,0,0
+59,111,GaussianNB,1,0,0
+59,111,BernoulliNB,1,0,0
+59,111,Logistic,1,1,1
+59,111,Decision tree,1,0,0
+60,000,Dummy,0,0,1
+60,000,GaussianNB,0,0,1
+60,000,BernoulliNB,0,0,1
+60,000,Logistic,0,0,1
+60,000,Decision tree,0,0,1
+60,001,Dummy,2,0,0
+60,001,GaussianNB,2,0,0
+60,001,BernoulliNB,2,0,0
+60,001,Logistic,2,0,0
+60,001,Decision tree,2,0,0
+60,010,Dummy,0,0,1
+60,010,GaussianNB,0,2,0
+60,010,BernoulliNB,0,1,0
+60,010,Logistic,0,1,0
+60,010,Decision tree,0,1,0
+60,011,Dummy,2,0,0
+60,011,GaussianNB,2,0,0
+60,011,BernoulliNB,2,0,0
+60,011,Logistic,2,2,1
+60,011,Decision tree,2,2,1
+60,100,Dummy,0,0,1
+60,100,GaussianNB,0,0,1
+60,100,BernoulliNB,0,0,1
+60,100,Logistic,0,0,1
+60,100,Decision tree,0,1,0
+60,101,Dummy,0,0,1
+60,101,GaussianNB,0,2,0
+60,101,BernoulliNB,0,2,0
+60,101,Logistic,0,2,0
+60,101,Decision tree,0,1,0
+60,110,Dummy,1,0,0
+60,110,GaussianNB,1,0,0
+60,110,BernoulliNB,1,0,0
+60,110,Logistic,1,0,0
+60,110,Decision tree,1,0,0
+60,111,Dummy,1,0,0
+60,111,GaussianNB,1,0,0
+60,111,BernoulliNB,1,0,0
+60,111,Logistic,1,1,1
+60,111,Decision tree,1,0,0
+61,000,Dummy,0,0,1
+61,000,GaussianNB,0,0,1
+61,000,BernoulliNB,0,0,1
+61,000,Logistic,0,0,1
+61,000,Decision tree,0,0,1
+61,001,Dummy,2,0,0
+61,001,GaussianNB,2,0,0
+61,001,BernoulliNB,2,0,0
+61,001,Logistic,2,0,0
+61,001,Decision tree,2,0,0
+61,010,Dummy,0,0,1
+61,010,GaussianNB,0,2,0
+61,010,BernoulliNB,0,1,0
+61,010,Logistic,0,1,0
+61,010,Decision tree,0,1,0
+61,011,Dummy,2,0,0
+61,011,GaussianNB,2,0,0
+61,011,BernoulliNB,2,0,0
+61,011,Logistic,2,2,1
+61,011,Decision tree,2,2,1
+61,100,Dummy,0,0,1
+61,100,GaussianNB,0,0,1
+61,100,BernoulliNB,0,0,1
+61,100,Logistic,0,0,1
+61,100,Decision tree,0,1,0
+61,101,Dummy,0,0,1
+61,101,GaussianNB,0,2,0
+61,101,BernoulliNB,0,2,0
+61,101,Logistic,0,2,0
+61,101,Decision tree,0,1,0
+61,110,Dummy,1,0,0
+61,110,GaussianNB,1,0,0
+61,110,BernoulliNB,1,0,0
+61,110,Logistic,1,0,0
+61,110,Decision tree,1,0,0
+61,111,Dummy,1,0,0
+61,111,GaussianNB,1,0,0
+61,111,BernoulliNB,1,0,0
+61,111,Logistic,1,1,1
+61,111,Decision tree,1,0,0
+62,000,Dummy,0,0,1
+62,000,GaussianNB,0,0,1
+62,000,BernoulliNB,0,0,1
+62,000,Logistic,0,0,1
+62,000,Decision tree,0,0,1
+62,001,Dummy,2,0,0
+62,001,GaussianNB,2,0,0
+62,001,BernoulliNB,2,0,0
+62,001,Logistic,2,0,0
+62,001,Decision tree,2,0,0
+62,010,Dummy,0,0,1
+62,010,GaussianNB,0,2,0
+62,010,BernoulliNB,0,1,0
+62,010,Logistic,0,1,0
+62,010,Decision tree,0,1,0
+62,011,Dummy,2,0,0
+62,011,GaussianNB,2,0,0
+62,011,BernoulliNB,2,0,0
+62,011,Logistic,2,2,1
+62,011,Decision tree,2,2,1
+62,100,Dummy,0,0,1
+62,100,GaussianNB,0,0,1
+62,100,BernoulliNB,0,0,1
+62,100,Logistic,0,0,1
+62,100,Decision tree,0,1,0
+62,101,Dummy,0,0,1
+62,101,GaussianNB,0,2,0
+62,101,BernoulliNB,0,2,0
+62,101,Logistic,0,2,0
+62,101,Decision tree,0,1,0
+62,110,Dummy,1,0,0
+62,110,GaussianNB,1,0,0
+62,110,BernoulliNB,1,0,0
+62,110,Logistic,1,0,0
+62,110,Decision tree,1,0,0
+62,111,Dummy,1,0,0
+62,111,GaussianNB,1,0,0
+62,111,BernoulliNB,1,0,0
+62,111,Logistic,1,1,1
+62,111,Decision tree,1,0,0
+63,000,Dummy,0,0,1
+63,000,GaussianNB,0,0,1
+63,000,BernoulliNB,0,0,1
+63,000,Logistic,0,0,1
+63,000,Decision tree,0,0,1
+63,001,Dummy,2,0,0
+63,001,GaussianNB,2,0,0
+63,001,BernoulliNB,2,0,0
+63,001,Logistic,2,0,0
+63,001,Decision tree,2,0,0
+63,010,Dummy,0,0,1
+63,010,GaussianNB,0,2,0
+63,010,BernoulliNB,0,1,0
+63,010,Logistic,0,1,0
+63,010,Decision tree,0,2,0
+63,011,Dummy,2,0,0
+63,011,GaussianNB,2,0,0
+63,011,BernoulliNB,2,0,0
+63,011,Logistic,2,2,1
+63,011,Decision tree,2,2,1
+63,100,Dummy,0,0,1
+63,100,GaussianNB,0,0,1
+63,100,BernoulliNB,0,0,1
+63,100,Logistic,0,0,1
+63,100,Decision tree,0,1,0
+63,101,Dummy,0,0,1
+63,101,GaussianNB,0,2,0
+63,101,BernoulliNB,0,2,0
+63,101,Logistic,0,2,0
+63,101,Decision tree,0,1,0
+63,110,Dummy,1,0,0
+63,110,GaussianNB,1,0,0
+63,110,BernoulliNB,1,0,0
+63,110,Logistic,1,0,0
+63,110,Decision tree,1,0,0
+63,111,Dummy,1,0,0
+63,111,GaussianNB,1,0,0
+63,111,BernoulliNB,1,0,0
+63,111,Logistic,1,1,1
+63,111,Decision tree,1,0,0
+64,000,Dummy,0,0,1
+64,000,GaussianNB,0,0,1
+64,000,BernoulliNB,0,0,1
+64,000,Logistic,0,0,1
+64,000,Decision tree,0,0,1
+64,001,Dummy,2,0,0
+64,001,GaussianNB,2,0,0
+64,001,BernoulliNB,2,0,0
+64,001,Logistic,2,0,0
+64,001,Decision tree,2,0,0
+64,010,Dummy,0,0,1
+64,010,GaussianNB,0,2,0
+64,010,BernoulliNB,0,1,0
+64,010,Logistic,0,1,0
+64,010,Decision tree,0,1,0
+64,011,Dummy,2,0,0
+64,011,GaussianNB,2,0,0
+64,011,BernoulliNB,2,0,0
+64,011,Logistic,2,2,1
+64,011,Decision tree,2,2,1
+64,100,Dummy,0,0,1
+64,100,GaussianNB,0,0,1
+64,100,BernoulliNB,0,0,1
+64,100,Logistic,0,0,1
+64,100,Decision tree,0,1,0
+64,101,Dummy,0,0,1
+64,101,GaussianNB,0,2,0
+64,101,BernoulliNB,0,2,0
+64,101,Logistic,0,2,0
+64,101,Decision tree,0,1,0
+64,110,Dummy,1,0,0
+64,110,GaussianNB,1,0,0
+64,110,BernoulliNB,1,0,0
+64,110,Logistic,1,0,0
+64,110,Decision tree,1,0,0
+64,111,Dummy,1,0,0
+64,111,GaussianNB,1,0,0
+64,111,BernoulliNB,1,0,0
+64,111,Logistic,1,1,1
+64,111,Decision tree,1,0,0
+65,000,Dummy,0,0,1
+65,000,GaussianNB,0,0,1
+65,000,BernoulliNB,0,0,1
+65,000,Logistic,0,0,1
+65,000,Decision tree,0,0,1
+65,001,Dummy,2,0,0
+65,001,GaussianNB,2,0,0
+65,001,BernoulliNB,2,0,0
+65,001,Logistic,2,0,0
+65,001,Decision tree,2,0,0
+65,010,Dummy,0,0,1
+65,010,GaussianNB,0,2,0
+65,010,BernoulliNB,0,1,0
+65,010,Logistic,0,1,0
+65,010,Decision tree,0,1,0
+65,011,Dummy,2,0,0
+65,011,GaussianNB,2,0,0
+65,011,BernoulliNB,2,0,0
+65,011,Logistic,2,2,1
+65,011,Decision tree,2,2,1
+65,100,Dummy,0,0,1
+65,100,GaussianNB,0,0,1
+65,100,BernoulliNB,0,0,1
+65,100,Logistic,0,0,1
+65,100,Decision tree,0,1,0
+65,101,Dummy,0,0,1
+65,101,GaussianNB,0,2,0
+65,101,BernoulliNB,0,2,0
+65,101,Logistic,0,2,0
+65,101,Decision tree,0,1,0
+65,110,Dummy,1,0,0
+65,110,GaussianNB,1,0,0
+65,110,BernoulliNB,1,0,0
+65,110,Logistic,1,0,0
+65,110,Decision tree,1,0,0
+65,111,Dummy,1,0,0
+65,111,GaussianNB,1,0,0
+65,111,BernoulliNB,1,0,0
+65,111,Logistic,1,1,1
+65,111,Decision tree,1,0,0
+66,000,Dummy,0,0,1
+66,000,GaussianNB,0,0,1
+66,000,BernoulliNB,0,0,1
+66,000,Logistic,0,0,1
+66,000,Decision tree,0,0,1
+66,001,Dummy,2,0,0
+66,001,GaussianNB,2,0,0
+66,001,BernoulliNB,2,0,0
+66,001,Logistic,2,0,0
+66,001,Decision tree,2,0,0
+66,010,Dummy,0,0,1
+66,010,GaussianNB,0,2,0
+66,010,BernoulliNB,0,1,0
+66,010,Logistic,0,1,0
+66,010,Decision tree,0,1,0
+66,011,Dummy,2,0,0
+66,011,GaussianNB,2,0,0
+66,011,BernoulliNB,2,0,0
+66,011,Logistic,2,2,1
+66,011,Decision tree,2,2,1
+66,100,Dummy,0,0,1
+66,100,GaussianNB,0,0,1
+66,100,BernoulliNB,0,0,1
+66,100,Logistic,0,0,1
+66,100,Decision tree,0,1,0
+66,101,Dummy,0,0,1
+66,101,GaussianNB,0,2,0
+66,101,BernoulliNB,0,2,0
+66,101,Logistic,0,2,0
+66,101,Decision tree,0,1,0
+66,110,Dummy,1,0,0
+66,110,GaussianNB,1,0,0
+66,110,BernoulliNB,1,0,0
+66,110,Logistic,1,0,0
+66,110,Decision tree,1,0,0
+66,111,Dummy,1,0,0
+66,111,GaussianNB,1,0,0
+66,111,BernoulliNB,1,0,0
+66,111,Logistic,1,1,1
+66,111,Decision tree,1,0,0
+67,000,Dummy,0,0,1
+67,000,GaussianNB,0,0,1
+67,000,BernoulliNB,0,0,1
+67,000,Logistic,0,0,1
+67,000,Decision tree,0,0,1
+67,001,Dummy,2,0,0
+67,001,GaussianNB,2,0,0
+67,001,BernoulliNB,2,0,0
+67,001,Logistic,2,0,0
+67,001,Decision tree,2,0,0
+67,010,Dummy,0,0,1
+67,010,GaussianNB,0,2,0
+67,010,BernoulliNB,0,1,0
+67,010,Logistic,0,1,0
+67,010,Decision tree,0,1,0
+67,011,Dummy,2,0,0
+67,011,GaussianNB,2,0,0
+67,011,BernoulliNB,2,0,0
+67,011,Logistic,2,2,1
+67,011,Decision tree,2,2,1
+67,100,Dummy,0,0,1
+67,100,GaussianNB,0,0,1
+67,100,BernoulliNB,0,0,1
+67,100,Logistic,0,0,1
+67,100,Decision tree,0,1,0
+67,101,Dummy,0,0,1
+67,101,GaussianNB,0,2,0
+67,101,BernoulliNB,0,2,0
+67,101,Logistic,0,2,0
+67,101,Decision tree,0,1,0
+67,110,Dummy,1,0,0
+67,110,GaussianNB,1,0,0
+67,110,BernoulliNB,1,0,0
+67,110,Logistic,1,0,0
+67,110,Decision tree,1,0,0
+67,111,Dummy,1,0,0
+67,111,GaussianNB,1,0,0
+67,111,BernoulliNB,1,0,0
+67,111,Logistic,1,1,1
+67,111,Decision tree,1,0,0
+68,000,Dummy,0,0,1
+68,000,GaussianNB,0,0,1
+68,000,BernoulliNB,0,0,1
+68,000,Logistic,0,0,1
+68,000,Decision tree,0,0,1
+68,001,Dummy,2,0,0
+68,001,GaussianNB,2,0,0
+68,001,BernoulliNB,2,0,0
+68,001,Logistic,2,0,0
+68,001,Decision tree,2,0,0
+68,010,Dummy,0,0,1
+68,010,GaussianNB,0,2,0
+68,010,BernoulliNB,0,1,0
+68,010,Logistic,0,1,0
+68,010,Decision tree,0,1,0
+68,011,Dummy,2,0,0
+68,011,GaussianNB,2,0,0
+68,011,BernoulliNB,2,0,0
+68,011,Logistic,2,2,1
+68,011,Decision tree,2,2,1
+68,100,Dummy,0,0,1
+68,100,GaussianNB,0,0,1
+68,100,BernoulliNB,0,0,1
+68,100,Logistic,0,0,1
+68,100,Decision tree,0,1,0
+68,101,Dummy,0,0,1
+68,101,GaussianNB,0,2,0
+68,101,BernoulliNB,0,2,0
+68,101,Logistic,0,2,0
+68,101,Decision tree,0,1,0
+68,110,Dummy,1,0,0
+68,110,GaussianNB,1,0,0
+68,110,BernoulliNB,1,0,0
+68,110,Logistic,1,0,0
+68,110,Decision tree,1,0,0
+68,111,Dummy,1,0,0
+68,111,GaussianNB,1,0,0
+68,111,BernoulliNB,1,0,0
+68,111,Logistic,1,1,1
+68,111,Decision tree,1,0,0
+69,000,Dummy,0,0,1
+69,000,GaussianNB,0,0,1
+69,000,BernoulliNB,0,0,1
+69,000,Logistic,0,0,1
+69,000,Decision tree,0,0,1
+69,001,Dummy,2,0,0
+69,001,GaussianNB,2,0,0
+69,001,BernoulliNB,2,0,0
+69,001,Logistic,2,0,0
+69,001,Decision tree,2,0,0
+69,010,Dummy,0,0,1
+69,010,GaussianNB,0,2,0
+69,010,BernoulliNB,0,1,0
+69,010,Logistic,0,1,0
+69,010,Decision tree,0,2,0
+69,011,Dummy,2,0,0
+69,011,GaussianNB,2,0,0
+69,011,BernoulliNB,2,0,0
+69,011,Logistic,2,2,1
+69,011,Decision tree,2,2,1
+69,100,Dummy,0,0,1
+69,100,GaussianNB,0,0,1
+69,100,BernoulliNB,0,0,1
+69,100,Logistic,0,0,1
+69,100,Decision tree,0,1,0
+69,101,Dummy,0,0,1
+69,101,GaussianNB,0,2,0
+69,101,BernoulliNB,0,2,0
+69,101,Logistic,0,2,0
+69,101,Decision tree,0,1,0
+69,110,Dummy,1,0,0
+69,110,GaussianNB,1,0,0
+69,110,BernoulliNB,1,0,0
+69,110,Logistic,1,0,0
+69,110,Decision tree,1,0,0
+69,111,Dummy,1,0,0
+69,111,GaussianNB,1,0,0
+69,111,BernoulliNB,1,0,0
+69,111,Logistic,1,1,1
+69,111,Decision tree,1,0,0
+70,000,Dummy,0,0,1
+70,000,GaussianNB,0,0,1
+70,000,BernoulliNB,0,0,1
+70,000,Logistic,0,0,1
+70,000,Decision tree,0,0,1
+70,001,Dummy,2,0,0
+70,001,GaussianNB,2,0,0
+70,001,BernoulliNB,2,0,0
+70,001,Logistic,2,0,0
+70,001,Decision tree,2,0,0
+70,010,Dummy,0,0,1
+70,010,GaussianNB,0,2,0
+70,010,BernoulliNB,0,1,0
+70,010,Logistic,0,1,0
+70,010,Decision tree,0,1,0
+70,011,Dummy,2,0,0
+70,011,GaussianNB,2,0,0
+70,011,BernoulliNB,2,0,0
+70,011,Logistic,2,2,1
+70,011,Decision tree,2,2,1
+70,100,Dummy,0,0,1
+70,100,GaussianNB,0,0,1
+70,100,BernoulliNB,0,0,1
+70,100,Logistic,0,0,1
+70,100,Decision tree,0,1,0
+70,101,Dummy,0,0,1
+70,101,GaussianNB,0,2,0
+70,101,BernoulliNB,0,2,0
+70,101,Logistic,0,2,0
+70,101,Decision tree,0,1,0
+70,110,Dummy,1,0,0
+70,110,GaussianNB,1,0,0
+70,110,BernoulliNB,1,0,0
+70,110,Logistic,1,0,0
+70,110,Decision tree,1,0,0
+70,111,Dummy,1,0,0
+70,111,GaussianNB,1,0,0
+70,111,BernoulliNB,1,0,0
+70,111,Logistic,1,1,1
+70,111,Decision tree,1,0,0
+71,000,Dummy,0,0,1
+71,000,GaussianNB,0,0,1
+71,000,BernoulliNB,0,0,1
+71,000,Logistic,0,0,1
+71,000,Decision tree,0,0,1
+71,001,Dummy,2,0,0
+71,001,GaussianNB,2,0,0
+71,001,BernoulliNB,2,0,0
+71,001,Logistic,2,0,0
+71,001,Decision tree,2,0,0
+71,010,Dummy,0,0,1
+71,010,GaussianNB,0,2,0
+71,010,BernoulliNB,0,0,1
+71,010,Logistic,0,1,0
+71,010,Decision tree,0,1,0
+71,011,Dummy,2,0,0
+71,011,GaussianNB,2,0,0
+71,011,BernoulliNB,2,0,0
+71,011,Logistic,2,2,1
+71,011,Decision tree,2,2,1
+71,100,Dummy,0,0,1
+71,100,GaussianNB,0,0,1
+71,100,BernoulliNB,0,0,1
+71,100,Logistic,0,0,1
+71,100,Decision tree,0,1,0
+71,101,Dummy,0,0,1
+71,101,GaussianNB,0,2,0
+71,101,BernoulliNB,0,2,0
+71,101,Logistic,0,2,0
+71,101,Decision tree,0,1,0
+71,110,Dummy,1,0,0
+71,110,GaussianNB,1,0,0
+71,110,BernoulliNB,1,0,0
+71,110,Logistic,1,0,0
+71,110,Decision tree,1,0,0
+71,111,Dummy,1,0,0
+71,111,GaussianNB,1,0,0
+71,111,BernoulliNB,1,0,0
+71,111,Logistic,1,1,1
+71,111,Decision tree,1,0,0

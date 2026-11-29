@@ -1,0 +1,7 @@
+results/article_seed42.csv: OK
+results/leave_pattern_out.csv: OK
+results/negative_control.csv: OK
+results/pattern_audit.csv: OK
+results/runs.csv: OK
+results/seed42_predictions.csv: OK
+results/summary.csv: OK

@@ -1,0 +1,12 @@
+test_article_reproducibility (test_benchmark.TestBenchmark.test_article_reproducibility) ... ok
+test_generator (test_benchmark.TestBenchmark.test_generator) ... ok
+test_oracle_clean (test_benchmark.TestBenchmark.test_oracle_clean) ... ok
+test_oracle_independent_enumeration (test_benchmark.TestBenchmark.test_oracle_independent_enumeration) ... ok
+test_oracle_noise (test_benchmark.TestBenchmark.test_oracle_noise) ... ok
+test_prior (test_benchmark.TestBenchmark.test_prior) ... ok
+test_truth_table (test_benchmark.TestBenchmark.test_truth_table) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.037s
+
+OK

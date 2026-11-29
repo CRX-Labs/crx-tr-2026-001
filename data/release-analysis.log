@@ -1,0 +1,7 @@
+scenario  rule_accuracy  bayes_accuracy  irreducible_error  rule_excess_error
+   Clean       1.000000        1.000000           0.000000       0.000000e+00
+ Flip 5%       0.918769        0.918769           0.081231       0.000000e+00
+Flip 15%       0.769919        0.769919           0.230081       1.110223e-16
+Flip 30%       0.580675        0.605510           0.394490       2.483500e-02
+Combined       0.766662        0.778963           0.221037       1.230109e-02
+Paired Brier difference mean, SD, min, max, positive: 0.09424554195120001 0.007580701341188347 0.076708488676 0.10835458512199997 30

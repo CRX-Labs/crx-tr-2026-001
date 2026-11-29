@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this technical report if you use this benchmark."
+title: "AI Shadow Profiler: Accuracy, Calibration and Robustness of Classifiers on Synthetic Psychophysiological Feature Proxies"
+authors:
+  - family-names: Srivastava
+    given-names: Shreyansh
+    affiliation: CRX Labs, India
+version: "1.0"
+type: software
+preferred-citation:
+  type: report
+  title: "AI Shadow Profiler: Accuracy, Calibration and Robustness of Classifiers on Synthetic Psychophysiological Feature Proxies"
+  authors:
+    - family-names: Srivastava
+      given-names: Shreyansh
+      affiliation: CRX Labs, India
+  institution:
+    name: CRX Labs
+  year: 2026
+  number: CRX-TR-2026-001
+  version: "1.0"

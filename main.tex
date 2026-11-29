@@ -1,0 +1,156 @@
+\documentclass[10pt,a4paper]{article}
+% Compile with LuaLaTeX (TeX Live 2025 or compatible).
+\usepackage[a4paper,top=22mm,bottom=22mm,left=23mm,right=23mm]{geometry}
+\usepackage{fontspec,unicode-math}
+\setmainfont{Libertinus Serif}
+\setsansfont{Libertinus Sans}
+\setmathfont{Libertinus Math}
+\usepackage[none]{hyphenat}
+\setlength{\emergencystretch}{2em}
+\usepackage{microtype,amsmath,booktabs,tabularx,array,graphicx,xcolor,caption,enumitem,fancyhdr,titlesec,hyperref,cleveref}
+\definecolor{crx}{HTML}{164E63}
+\definecolor{ink}{HTML}{142630}
+\definecolor{muted}{HTML}{52616A}
+\hypersetup{colorlinks=true,linkcolor=crx,citecolor=crx,urlcolor=crx,pdftitle={AI Shadow Profiler: Accuracy, Calibration and Robustness of Classifiers on Synthetic Psychophysiological Feature Proxies},pdfauthor={Shreyansh Srivastava; CRX Labs},pdfsubject={Independent technical report, v1.0}}
+\urlstyle{same}
+\setlength{\parindent}{1em}\setlength{\parskip}{2pt}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\sffamily\small\textbf{CRX LABS}\enspace\textcolor{muted}{/ CRX-TR-2026-001}}\fancyhead[R]{\sffamily\small\textcolor{muted}{v1.0}}\fancyfoot[L]{\sffamily\footnotesize\textcolor{muted}{Independent technical report · Synthetic benchmark · Not peer reviewed}}\fancyfoot[R]{\sffamily\small\thepage}\renewcommand{\headrulewidth}{.4pt}\renewcommand{\footrulewidth}{.3pt}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\thesection.}{.55em}{}\titleformat{\subsection}{\normalsize\bfseries\color{crx}}{\thesubsection}{.55em}{}\titlespacing*{\section}{0pt}{12pt}{5pt}\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+\captionsetup{font=small,labelfont={bf,color=crx},skip=5pt,justification=raggedright,singlelinecheck=false,hypcap=false}
+\setlist{nosep,leftmargin=*}\renewcommand{\arraystretch}{1.14}
+\newcommand{\R}{\mathcal R}\newcommand{\E}{\mathbb E}\newcommand{\ind}{\mathbf 1}\newcommand{\supp}{\mathcal X}
+\newcommand{\fig}[2]{\includegraphics[width=#1]{figures/#2.pdf}}
+\begin{document}
+\thispagestyle{fancy}
+\noindent{\sffamily\bfseries\large\color{crx} CRX LABS}\hfill{\sffamily\small TECHNICAL REPORT / NOVEMBER 2026}\par
+\noindent{\sffamily\small\color{muted} INDEPENDENT RESEARCH \& ENGINEERING}\par\vspace{9pt}
+\noindent{\fontsize{23}{26}\selectfont\bfseries\color{ink}\raggedright AI Shadow Profiler: Accuracy, Calibration and Robustness of Classifiers on Synthetic \mbox{Psychophysiological} Feature Proxies\par}
+\vspace{9pt}\noindent{\large\bfseries Shreyansh Srivastava}\textsuperscript{1}\par
+\noindent\textsuperscript{1}CRX Labs, India \;·\; \href{https://crxlabs.netlify.app/}{crxlabs.netlify.app}\par
+\noindent{\small\color{muted}Version 1.0, 28 November 2026.}\par
+\vspace{5pt}\hrule\vspace{5pt}
+\noindent\textbf{Abstract.} Rule-generated datasets permit controlled evaluation of machine learning pipelines, but perfect holdout accuracy can conceal limited support, sensitivity to corruption and unreliable confidence. We extend the AI Shadow Profiler demonstration with a finite-support benchmark of three binary feature proxies and three deterministic target classes. Four learned classifiers and three reference comparators are evaluated over 30 random seeds and eight conditions. All learned methods attain 100\% clean holdout accuracy with complete train--test pattern overlap. At 30\% independent bit corruption, mean accuracy falls to 57.51\% (dummy: 56.42\%). Excluding one binary pattern from training reduces equally weighted accuracy to 25--50\%. Under combined distribution shift and corruption, Gaussian and Bernoulli Naive Bayes share 76.46\% accuracy but differ in multiclass Brier score (0.471 vs. 0.377). Exact enumeration establishes a Bayes-optimal population accuracy of 60.55\% at 30\% corruption, separating irreducible information loss from decision-rule regret. These findings motivate explicit support auditing, oracle benchmarking and probabilistic evaluation. No physiological recordings or validated psychological outcomes are used.
+\par\smallskip\noindent\textbf{Keywords:} synthetic benchmarks; finite support; Naive Bayes; distribution shift; calibration; Bayes risk; reproducibility.
+\section{Introduction}
+The original AI Shadow Profiler article~\cite{original} implements an illustrative behavioural-classification pipeline using binary flags inspired by electrodermal activity, cardiac activity and electroencephalography. In that demonstration, the targets are assigned by a deterministic rule rather than measured human outcomes. This distinction is essential: a model can learn the supplied mapping without learning anything about human physiology.
+
+This report investigates three questions: (i) whether clean accuracy persists when training support is incomplete; (ii) how measurement corruption and distribution changes affect decisions; and (iii) whether identical accuracy conceals differences in probability quality. We preserve the original simulation and extend its analysis with a finite-support population calculation and paired, seed-level metric comparisons. The contribution is a controlled, reproducible engineering case study, not a novel classifier or evidence of real-world profiling.
+\section{Related work}
+Domingos and Pazzani~\cite{domingos} distinguish the accuracy of Naive Bayes decisions from the accuracy of its estimated probabilities. Guo et al.~\cite{guo} and Ovadia et al.~\cite{ovadia} motivate separate evaluation of confidence and distribution shift. WESAD~\cite{wesad} illustrates what a genuinely physiological dataset entails; it is not used in this study. The estimator definitions follow the scikit-learn documentation~\cite{nb,cal}. This review is targeted rather than systematic.
+\newpage
+\section{Formal problem specification}
+\subsection{Latent support and deterministic targets}
+Let $X=(a,b,c)\in\supp=\{0,1\}^3$ denote three binary proxies. For the training distribution, $X_j\sim\operatorname{Bernoulli}(p_j)$ independently, where $p=(0.35,0.40,0.45)$. The target $Y=g(X)\in\{0,1,2\}$ is defined by
+\begin{equation}\label{eq:label}
+g(a,b,c)=\begin{cases}1,&a=b=1,\\2,&a=0,\ c=1,\\0,&\text{otherwise}.\end{cases}
+\end{equation}
+The class labels 0, 1 and 2 are arbitrary baseline, elevated and attention proxies; these names carry no independently established psychological meaning. The entire mapping consists of only eight patterns (\cref{tab:truth}).
+\begin{center}\captionof{table}{Complete finite-support target mapping.}\label{tab:truth}\begin{tabular}{l*{8}{c}}\toprule
+$X$ &000&001&010&011&100&101&110&111\\\midrule
+$g(X)$&0&2&0&2&0&0&1&1\\\bottomrule\end{tabular}\end{center}
+\subsection{Controlled dependence and covariate changes}
+For test scenarios, define a mixture of independent Bernoulli sampling and a common-uniform construction. With probability $\rho$, draw $U\sim\mathcal U(0,1)$ and set $X_j=\ind\{U<p_j\}$; otherwise sample the independent bits. The resulting joint mass is
+\begin{align}
+\pi_{p,\rho}(x)&=(1-\rho)\prod_{j=1}^{3}p_j^{x_j}(1-p_j)^{1-x_j}+\rho\,m_p(x),\\
+m_p(x)&=\left[\min\bigl(\{p_j:x_j=1\}\cup\{1\}\bigr)-\max\bigl(\{p_j:x_j=0\}\cup\{0\}\bigr)\right]_+ .
+\end{align}
+Here $[v]_+=\max(v,0)$. The construction preserves $\Pr(X_j=1)=p_j$ while permitting dependence. The shifted marginals are $p'=(0.65,0.25,0.70)$.
+\subsection{Observation channel}
+The classifier observes $Z=X\oplus E$, where $E_j\sim\operatorname{Bernoulli}(q)$ independently of $X$ and of other error bits. The label remains $g(X)$, not $g(Z)$. For Hamming distance $d_H(x,z)$,
+\begin{equation}\label{eq:channel}
+L_q(z\mid x)=q^{d_H(x,z)}(1-q)^{3-d_H(x,z)}.
+\end{equation}
+The rates $q$ and $\rho$ are illustrative simulation choices, not estimated sensor parameters.
+\subsection{Exact posterior and risk decomposition}
+Because $|\supp|=8$, all latent states can be enumerated without approximation. Let
+\begin{equation}
+J(z,k)=\sum_{x\in\supp:g(x)=k}\pi_{p,\rho}(x)L_q(z\mid x),\qquad \eta_k(z)=\frac{J(z,k)}{\sum_\ell J(z,\ell)}.
+\end{equation}
+For nonzero observation mass, the oracle predicts $h^*(z)=\arg\max_k\eta_k(z)$. Under zero--one loss, $A^*=\sum_z\max_k J(z,k)$ is the Bayes-optimal population accuracy. For the fixed rule $h_g(z)=g(z)$, $A_g=\sum_z J(z,g(z))$. Consequently,
+\begin{equation}\label{eq:risk}
+\underbrace{1-A_g}_{\text{rule error}}=\underbrace{1-A^*}_{\text{irreducible error}}+\underbrace{A^*-A_g}_{\text{excess rule error}}.
+\end{equation}
+This decomposition provides a check on empirical simulation results. The oracle knows the generating parameters, so it is an upper reference for population accuracy, not a deployable estimator.
+\newpage
+\section{Experimental protocol}
+\subsection{Data generation and scenario matrix}
+For each seed $s\in\{42,\ldots,71\}$, 600 rows are generated using the original article reconstruction. A stratified 80/20 split produces 480 training and 120 holdout rows. Seed 42 has class counts $(336,84,180)$. Seven additional conditions each generate 2,000 fresh latent vectors using independent deterministic streams keyed by seed and scenario. Each estimator sees the same observations within a scenario; no estimator is adapted using shifted test data.
+\begin{center}\captionof{table}{Main evaluation scenarios. $p=(.35,.40,.45)$, $p'=(.65,.25,.70)$.}\label{tab:scenarios}
+\begin{tabular}{lccrr}\toprule Scenario & Marginals & $\rho$ & $q$ & Test $n$\\\midrule
+Article holdout &$p$&0&0&120\\Clean &$p$&0&0&2,000\\Flip 5\% &$p$&0&.05&2,000\\Flip 15\% &$p$&0&.15&2,000\\Flip 30\% &$p$&0&.30&2,000\\Marginal shift &$p'$&0&0&2,000\\Correlated &$p$&.7&0&2,000\\Combined &$p'$&.7&.15&2,000\\\bottomrule\end{tabular}\end{center}
+\subsection{Estimators and reference baselines}
+The learned classifiers are Gaussian Naive Bayes (GNB; default variance smoothing), Bernoulli Naive Bayes (BNB; $\alpha=1$), logistic regression (LR; default regularization, maximum 1,000 iterations) and an unrestricted decision tree (DT). A prior-only dummy estimates class frequencies and predicts the modal training class. All defaults follow scikit-learn 1.8.0. The fixed rule returns a one-hot vector for $g(Z)$; the oracle returns the posterior above. No hyperparameter search or post-hoc calibration is performed.
+\subsection{Support and negative controls}
+In the leave-one-pattern-out (LOPO) control, the fitted estimator is trained on all original rows except those matching a chosen pattern, then evaluated once on that pattern. The eight patterns receive equal weight. The shuffled-label control independently permutes training labels while leaving the original holdout unchanged. Both controls are evaluated separately from the main scenario matrix.
+\subsection{Metrics and aggregation}
+For predicted class $\hat y_i=\arg\max_k \hat p_{ik}$ and confidence $c_i=\max_k\hat p_{ik}$, the reported metrics include accuracy, balanced accuracy (mean recall), macro-F1, multiclass Brier score (BS), negative log-likelihood (NLL) and top-label expected calibration error (ECE):
+\begin{align}
+\mathrm{Acc}&=\frac1n\sum_i\ind\{\hat y_i=y_i\}, &\mathrm{BS}&=\frac1n\sum_i\sum_k(\hat p_{ik}-\ind\{y_i=k\})^2,\\
+\mathrm{NLL}&=-\frac1n\sum_i\log\hat p_{i,y_i},&\mathrm{ECE}&=\sum_{b=1}^{10}\frac{|B_b|}{n}\,|\mathrm{acc}(B_b)-\mathrm{conf}(B_b)|.
+\end{align}
+Brier score ranges from 0 to 2. NLL is clipped at machine precision by the library; ECE uses ten equal-width bins and omits empty bins. ECE is bin-dependent and not classwise calibration. Means and sample standard deviations (SD) across seeds are descriptive, not confidence intervals. Shared test observations imply paired comparisons, not independent model evidence.
+\newpage
+\section{Results}
+\subsection{Support overlap and noise sensitivity}
+All eight patterns occur in both training and holdout sets for every seed. All four learned methods recover the mapping exactly on clean data, including clean marginal and dependence shifts. Their accuracy degrades identically under bit corruption (\cref{tab:acc,fig:noise}).
+\begin{center}\captionof{table}{Mean empirical accuracy (\%) across 30 seeds. The learned methods and fixed rule have identical displayed results.}\label{tab:acc}
+\begin{tabular}{lrrrrr}\toprule Method & Holdout & Clean & $q=.05$ & $q=.15$ & $q=.30$\\\midrule Dummy &56.42&56.69&56.61&56.61&56.42\\GNB / BNB / LR / DT &100.00&100.00&91.60&76.95&57.51\\Fixed rule &100.00&100.00&91.60&76.95&57.51\\Oracle &100.00&100.00&91.60&76.95&59.84\\\bottomrule\end{tabular}\end{center}
+\begin{center}\fig{.90\linewidth}{noise}\captionof{figure}{Exact population curves (lines) from finite-state enumeration; empirical means and sample SD (markers and error bars) from the 30-seed benchmark. Learned classifiers overlap the fixed rule. The continuous curve is analytical, not a new training sweep.}\label{fig:noise}\end{center}
+\subsection{Population risk: exact enumeration}
+At $q=.30$, analytical rule accuracy is 58.0675\%, compared with the Bayes optimum of 60.5510\%. By \cref{eq:risk}, 39.4490 percentage points of error are irreducible under the observation channel, and 2.4835 points arise from using $g(Z)$ rather than the optimal decision. These values are population quantities rather than finite-sample averages.
+\begin{center}\captionof{table}{Exact population accuracy and error decomposition (\%). Rounded to two decimals; computed independently from the eight-state joint distribution.}\label{tab:risk}
+\begin{tabular}{lrrrr}\toprule Condition & $A_g$ & $A^*$ & $1-A^*$ & $A^*-A_g$\\\midrule
+Clean &100.00&100.00&0.00&0.00\\Flip 5\% &91.88&91.88&8.12&0.00\\Flip 15\% &76.99&76.99&23.01&0.00\\Flip 30\% &58.07&60.55&39.45&2.48\\Combined &76.67&77.90&22.10&1.23\\\bottomrule\end{tabular}\end{center}
+The simulation and exact calculation agree qualitatively. The oracle's empirical accuracy is subject to sampling variability, so it should not be treated as an absolute sample-level upper bound.
+\newpage
+\subsection{Extrapolation under support exclusion}
+The LOPO control reveals an important distinction: sample-level generalization within the same eight-pattern support is not evidence of extrapolation to a missing combination. LR reaches 50\%, GNB and DT reach 25\%, and BNB reaches 25.42\%. The prior-only dummy achieves 48.33\%. The heatmap (\cref{fig:loo}) shows where the learned mapping fails. Shuffled-label holdout scores remain near the majority-class baseline (56.11--56.42\%), a negative control for learning the artificial mapping.
+\begin{center}
+\begin{minipage}[t]{.59\linewidth}\vspace{0pt}\centering\fig{\linewidth}{support}\captionof{figure}{Correct fraction per excluded pattern across 30 seeds. Patterns receive equal weight.}\label{fig:loo}\end{minipage}\hfill
+\begin{minipage}[t]{.39\linewidth}\vspace{0pt}\centering\captionof{table}{Control accuracy (\%).}\small\setlength{\tabcolsep}{3pt}\begin{tabular}{lrr}\toprule Method & LOPO & Shuffled\\\midrule Dummy &48.33&56.42\\GNB &25.00&56.11\\BNB &25.42&56.42\\LR &50.00&56.11\\DT &25.00&56.11\\\bottomrule\end{tabular}\end{minipage}
+\end{center}
+\subsection{Calibration and probability quality under combined shift}
+\begin{center}\captionof{table}{Combined-condition mean metrics. Accuracy SD is expressed in percentage points; lower BS, NLL and ECE are better.}\label{tab:combined}
+\begin{tabular}{lrrrrr}\toprule Method & Acc. (SD) & Macro-F1 & BS & NLL & ECE\\\midrule
+Dummy &66.50 (1.03)&.266&.550&.964&.100\\GNB &76.46 (1.08)&.695&.471&6.539&.235\\BNB &76.46 (1.08)&.695&.377&.752&.136\\LR &76.46 (1.08)&.695&.421&.836&.158\\DT &76.46 (1.08)&.695&.471&8.486&.235\\Fixed rule &76.46 (1.08)&.695&.471&8.486&.235\\Oracle &77.59 (1.01)&.527&.313&.546&.017\\\bottomrule\end{tabular}\end{center}
+\begin{center}\begin{minipage}[t]{.49\linewidth}\centering\fig{\linewidth}{brier}\captionof{figure}{Brier score, mean $\pm$ sample SD across seeds.}\label{fig:brier}\end{minipage}\hfill\begin{minipage}[t]{.49\linewidth}\centering\fig{\linewidth}{calibration}\captionof{figure}{Top-label reliability for seed 42 only; occupied bins connected for readability.}\label{fig:cal}\end{minipage}\end{center}
+The paired seed-level Brier difference $\mathrm{BS}_{\mathrm{GNB}}-\mathrm{BS}_{\mathrm{BNB}}$ is positive in 30/30 runs: mean 0.09425, SD 0.00758, range 0.07671--0.10835. This descriptive comparison does not establish universal superiority. The oracle optimizes zero--one loss, not macro-F1, explaining why improved overall accuracy need not imply improved class-balanced performance.
+\newpage
+\section{Discussion}
+The experiments show that accuracy on a tiny deterministic support measures successful reproduction of a known rule. Since every holdout pattern is represented in training, the split is valid for its own data-generating distribution but does not test extrapolation. This is support overlap, not evidence of accidental row leakage. No learned model improves clean accuracy over the known rule.
+
+The finite-state analysis separates degradation attributable to observation noise from excess error attributable to decisions. In contrast, probability metrics differentiate learned methods even when decisions coincide. Near-deterministic probabilities lead to large NLL on wrong predictions; BNB's lower Brier score in the combined condition is a scenario-specific finding. LR has the lowest Brier score among learned models at 5\% corruption in the archived results. Neither accuracy nor ECE alone establishes reliable uncertainty.
+\subsection{Threats to validity and scope}
+\begin{itemize}
+\item \textbf{Construct validity:} the binary flags and deterministic labels are illustrative proxies, not measured signals or validated psychological constructs.
+\item \textbf{Internal validity:} one label function, fixed model configurations, one dependence construction and symmetric independent bit errors; exploratory protocol not preregistered.
+\item \textbf{External validity:} three binary inputs cannot represent temporal dynamics, person-specific variation, artifacts, missingness or physiological sensor behaviour.
+\item \textbf{Statistical validity:} 30 seeds characterize Monte Carlo variation; the paired differences are descriptive, without formal inferential testing or third-party replication.
+\end{itemize}
+This report makes no claim of clinical utility, human behavioural prediction, real-world model superiority or comprehensive research novelty. A future study could use a consented, narrowly defined task and a suitable physiological dataset, with participant-disjoint validation, documented signal preprocessing and ethics/privacy review. The prototype must not be used for surveillance, hiring, medical decisions or individual assessment.
+\section{Reproducibility and research governance}
+\begin{center}\captionof{table}{Execution provenance and availability.}\label{tab:prov}
+\begin{tabularx}{\linewidth}{@{}lX@{}}\toprule Item & Record\\\midrule
+Original runtime & Python 3.13.5; NumPy 2.3.5; pandas 2.2.3; scikit-learn 1.8.0; Matplotlib 3.10.8; Linux\\
+Main evaluations & $30\times8\times7=1,680$; 1,200 LOPO and 150 shuffled-label control evaluations\\
+Original verification & Seven unit tests passed; seven CSV files byte-identical across repeat runs, according to archived logs\\
+Release verification & Fresh execution on 28 November 2026: all seven tests passed; all seven benchmark CSVs matched the archived inputs byte for byte\\
+Availability & Companion release archive includes source, lockfile, CSVs, analysis, logs and figures\\\bottomrule\end{tabularx}\end{center}
+The original benchmark can be regenerated with \texttt{python benchmark.py} and verified using \texttt{python -m unittest -v test\_benchmark}. The supplementary \texttt{analyze.py} reconstructs the added calculations and figures. Cross-platform byte equality is not guaranteed. No human-subject data are involved. \textbf{Declarations.} No human participants or personal records were used. This work received no external funding. The author declares no competing interests relevant to this research. The author approves \href{https://www.apache.org/licenses/LICENSE-2.0}{Apache-2.0} for original code and \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} for the manuscript, original figures and synthetic data, subject to applicable third-party rights. The original project and article are credited to CODERUDRA-X~\cite{original}. AI tools assisted benchmark implementation, analysis, drafting and typesetting; the author confirms review of the manuscript and accepts responsibility for its scientific content and authorship. The lab's organization page is \url{https://github.com/CRX-Labs}; this is not a verified artifact repository. Public deposit and DOI registration are pending; this report has not been peer reviewed.
+\section{Conclusion}
+In this finite synthetic benchmark, perfect holdout accuracy coexists with poor unseen-pattern performance and distinct probability-quality failures. Support audits, exact Bayes references and paired probabilistic comparisons provide a more informative engineering evaluation than a single accuracy number. The appropriate claim is a reproducible controlled simulation, not a validated psychophysiological classifier.
+\newpage
+\begin{thebibliography}{9}\setlength{\itemsep}{5pt}
+\bibitem{original} CODERUDRA-X. \emph{Building AI Shadow Profiler: How I Prototyped a Behavioral Classifier in a 100-Minute Lab Session}. Hashnode, 2026. \url{https://coderudra-x.hashnode.dev/ai-shadow-profiler}.
+\bibitem{domingos} P. Domingos and M. Pazzani. On the optimality of the simple Bayesian classifier under zero-one loss. \emph{Machine Learning}, 29:103--130, 1997. \href{https://doi.org/10.1023/A:1007413511361}{doi:10.1023/A:1007413511361}.
+\bibitem{guo} C. Guo, G. Pleiss, Y. Sun and K. Q. Weinberger. On calibration of modern neural networks. In \emph{Proceedings of ICML}, PMLR 70:1321--1330, 2017. \url{https://proceedings.mlr.press/v70/guo17a.html}.
+\bibitem{ovadia} Y. Ovadia et al. Can you trust your model's uncertainty? Evaluating predictive uncertainty under dataset shift. In \emph{Advances in Neural Information Processing Systems}, 32, 2019. \url{https://arxiv.org/abs/1906.02530}.
+\bibitem{wesad} P. Schmidt, A. Reiss, R. Dürichen, C. Marberger and K. Van Laerhoven. Introducing WESAD, a multimodal dataset for wearable stress and affect detection. In \emph{Proceedings of ICMI}, 2018. \href{https://doi.org/10.1145/3242969.3242985}{doi:10.1145/3242969.3242985}.
+\bibitem{nb} Scikit-learn developers. Naive Bayes. Online user guide. \url{https://scikit-learn.org/stable/modules/naive_bayes.html}.
+\bibitem{cal} Scikit-learn developers. Probability calibration. Online user guide. \url{https://scikit-learn.org/stable/modules/calibration.html}.
+\end{thebibliography}
+\section*{Version record}
+\begin{tabularx}{\linewidth}{@{}lX@{}}\toprule Version & Changes\\\midrule v0.1 & Original synthetic benchmark and first technical-report draft.\\v0.2 & LuaLaTeX typesetting, formal finite-state derivation, exact population risk, paired Brier analysis, regenerated vector figures, author attribution.\\v1.0-rc.1 & Fresh benchmark replay, checksum comparison, typesetting corrections and release metadata.\\v1.0 & Author declarations confirmed, license terms recorded and publication authorized.\\\bottomrule\end{tabularx}
+\par\medskip\noindent\textbf{Release status.} Author-approved version 1.0, prepared for public deposit. Public archival and external review remain pending.
+\end{document}

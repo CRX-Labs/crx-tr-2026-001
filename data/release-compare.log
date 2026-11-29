@@ -1,0 +1,7 @@
+article_seed42.csv MATCH
+leave_pattern_out.csv MATCH
+negative_control.csv MATCH
+pattern_audit.csv MATCH
+runs.csv MATCH
+seed42_predictions.csv MATCH
+summary.csv MATCH

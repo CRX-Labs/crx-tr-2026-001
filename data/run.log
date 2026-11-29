@@ -1,0 +1,72 @@
+       scenario         model  accuracy_mean   brier_mean     ece_mean
+Article holdout         Dummy       0.564167 5.725460e-01 2.638889e-03
+Article holdout    GaussianNB       1.000000 1.286107e-19 1.173254e-10
+Article holdout   BernoulliNB       1.000000 4.255872e-02 1.000569e-01
+Article holdout      Logistic       1.000000 1.229140e-02 6.657205e-02
+Article holdout Decision tree       1.000000 0.000000e+00 0.000000e+00
+Article holdout    Fixed rule       1.000000 0.000000e+00 0.000000e+00
+Article holdout        Oracle       1.000000 0.000000e+00 0.000000e+00
+          Clean         Dummy       0.566867 5.743173e-01 2.106667e-02
+          Clean    GaussianNB       1.000000 1.410115e-19 1.226458e-10
+          Clean   BernoulliNB       1.000000 4.449434e-02 1.017421e-01
+          Clean      Logistic       1.000000 1.274817e-02 6.743810e-02
+          Clean Decision tree       1.000000 0.000000e+00 0.000000e+00
+          Clean    Fixed rule       1.000000 0.000000e+00 0.000000e+00
+          Clean        Oracle       1.000000 0.000000e+00 0.000000e+00
+        Flip 5%         Dummy       0.566067 5.749128e-01 2.000000e-02
+        Flip 5%    GaussianNB       0.916033 1.679333e-01 8.396667e-02
+        Flip 5%   BernoulliNB       0.916033 1.691794e-01 6.353524e-02
+        Flip 5%      Logistic       0.916033 1.558768e-01 2.845735e-02
+        Flip 5% Decision tree       0.916033 1.679333e-01 8.396667e-02
+        Flip 5%    Fixed rule       0.916033 1.679333e-01 8.396667e-02
+        Flip 5%        Oracle       0.916033 1.530687e-01 7.512603e-03
+       Flip 15%         Dummy       0.566067 5.745328e-01 2.134444e-02
+       Flip 15%    GaussianNB       0.769483 4.610333e-01 2.305167e-01
+       Flip 15%   BernoulliNB       0.769483 3.867580e-01 1.252658e-01
+       Flip 15%      Logistic       0.769483 4.058581e-01 1.595756e-01
+       Flip 15% Decision tree       0.769483 4.610333e-01 2.305167e-01
+       Flip 15%    Fixed rule       0.769483 4.610333e-01 2.305167e-01
+       Flip 15%        Oracle       0.769483 3.539991e-01 1.086416e-02
+       Flip 30%         Dummy       0.564183 5.763460e-01 2.186111e-02
+       Flip 30%    GaussianNB       0.575067 8.498667e-01 4.249333e-01
+       Flip 30%   BernoulliNB       0.575067 6.822383e-01 3.117662e-01
+       Flip 30%      Logistic       0.575067 7.446685e-01 3.514738e-01
+       Flip 30% Decision tree       0.575067 8.498667e-01 4.249333e-01
+       Flip 30%    Fixed rule       0.575067 8.498667e-01 4.249333e-01
+       Flip 30%        Oracle       0.598433 5.186731e-01 1.674692e-02
+ Marginal shift         Dummy       0.592133 5.683218e-01 3.054444e-02
+ Marginal shift    GaussianNB       1.000000 9.871683e-20 1.009795e-10
+ Marginal shift   BernoulliNB       1.000000 3.972590e-02 1.082769e-01
+ Marginal shift      Logistic       1.000000 1.788063e-02 8.801233e-02
+ Marginal shift Decision tree       1.000000 0.000000e+00 0.000000e+00
+ Marginal shift    Fixed rule       1.000000 0.000000e+00 0.000000e+00
+ Marginal shift        Oracle       1.000000 0.000000e+00 0.000000e+00
+     Correlated         Dummy       0.552850 6.300823e-01 2.512778e-02
+     Correlated    GaussianNB       1.000000 5.598163e-20 7.586524e-11
+     Correlated   BernoulliNB       1.000000 2.894339e-02 8.198194e-02
+     Correlated      Logistic       1.000000 6.111671e-03 4.489333e-02
+     Correlated Decision tree       1.000000 0.000000e+00 0.000000e+00
+     Correlated    Fixed rule       1.000000 0.000000e+00 0.000000e+00
+     Correlated        Oracle       1.000000 0.000000e+00 0.000000e+00
+       Combined         Dummy       0.664950 5.499679e-01 9.953333e-02
+       Combined    GaussianNB       0.764567 4.708667e-01 2.354333e-01
+       Combined   BernoulliNB       0.764567 3.766211e-01 1.361829e-01
+       Combined      Logistic       0.764567 4.206770e-01 1.578835e-01
+       Combined Decision tree       0.764567 4.708667e-01 2.354333e-01
+       Combined    Fixed rule       0.764567 4.708667e-01 2.354333e-01
+       Combined        Oracle       0.775950 3.131801e-01 1.724128e-02
+LOPO model
+BernoulliNB      0.254167
+Decision tree    0.250000
+Dummy            0.483333
+GaussianNB       0.250000
+Logistic         0.500000
+Name: correct, dtype: float64
+negative model
+BernoulliNB      0.564167
+Decision tree    0.561111
+Dummy            0.564167
+GaussianNB       0.561111
+Logistic         0.561111
+Name: accuracy, dtype: float64
+runs 1680
